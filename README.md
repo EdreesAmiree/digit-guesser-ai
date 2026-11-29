@@ -34,7 +34,7 @@ Final test accuracy: **~98%** on the 10,000 MNIST test images.
 
 Install dependencies:
 
-bash
+```bash
 pip install -r requirements.txt
 tkinter ships with Python. On Linux, if it's missing:
 
